@@ -1,0 +1,10 @@
+ragas
+langchain
+langchain-community
+chromadb
+python-dotenv
+datasets
+pandas
+langchain-chroma
+sentence-transformers
+langchain_huggingface
